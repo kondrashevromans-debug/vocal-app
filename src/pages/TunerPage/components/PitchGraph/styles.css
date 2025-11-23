@@ -1,0 +1,12 @@
+/* src/pages/TunerPage/components/PitchGraph/styles.css */
+.canvas-viewport {
+  flex-grow: 1;
+  height: 100%;
+  position: absolute; /* <-- ИЗМЕНЕНИЕ: Позиционируем абсолютно */
+  left: 4.7rem; /* <-- ИЗМЕНЕНИЕ: Сдвигаем вправо на ширину пианино */
+  right: 0;
+  top: 0;
+  overflow: hidden; /* Важно, чтобы canvas не вылезал */
+}
+
+/* canvas сам по себе не нуждается в стилях, т.к. его размеры задаются из JS */

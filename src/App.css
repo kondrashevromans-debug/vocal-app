@@ -1,0 +1,6 @@
+.app-container {
+  max-width: 500px; /* Ограничиваем максимальную ширину для удобства на десктопе */
+  margin: 0 auto;
+  height: 100vh;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
